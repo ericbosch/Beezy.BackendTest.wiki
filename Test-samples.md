@@ -1,3 +1,1 @@
-link 1
-link 2
-link 3
+This section contains some sample requests for the api.
